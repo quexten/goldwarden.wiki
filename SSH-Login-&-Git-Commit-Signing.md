@@ -1,5 +1,8 @@
 Goldwarden can store SSH keys in your Bitwarden and serve them directly via the ssh-agent protocol.
 
+[goldwarden_ssh.webm](https://github.com/quexten/goldwarden/assets/11866552/9058f734-60e0-4dd3-b9f8-1d77f7cf4c65)
+
+
 To get started, you need to configure your SSH_AUTH_SOCK environment variable to use Goldwarden's SSH socket:
 `SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock`
 This should be done in your .bashrc or .zshrc file in order to be available whenever you use your terminal. This also works with other tools using the SSH socket, such as VSCode.
@@ -23,6 +26,9 @@ You can use this to import existing keys. Password-protected keyfiles are curren
 
 
 ## Git Signing
+[goldwarden_git.webm](https://github.com/quexten/goldwarden/assets/11866552/f47dcd93-789d-4fcc-954b-d43d9033e213)
+
+
 If you want to sign your git commits using an SSH key from your vault, you need to edit your `~/.gitconfig`:
 ```
 [user]
