@@ -1,1 +1,1 @@
-# todo
+While unlocked, when you use "login-with-device" on another device, Goldwarden will automatically prompt you for approval. There is no further setup required for this.
