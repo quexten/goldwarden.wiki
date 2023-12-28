@@ -19,6 +19,9 @@ private-key: <contents of id_ed25519> (hidden field)
 public-key: <contents of id_ed25519.pub>
 ```
 
+You can use this to import existing keys. Password-protected keyfiles are currently not supported.
+
+
 ## Git Signing
 If you want to sign your git commits using an SSH key from your vault, you need to edit your `~/.gitconfig`:
 ```
