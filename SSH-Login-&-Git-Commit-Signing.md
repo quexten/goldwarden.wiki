@@ -1,0 +1,36 @@
+Goldwarden can store SSH keys in your Bitwarden and serve them directly via the ssh-agent protocol.
+
+To get started, you need to configure your SSH_AUTH_SOCK environment variable to use Goldwarden's SSH socket:
+`SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock`
+This should be done in your .bashrc or .zshrc file in order to be available whenever you use your terminal. This also works with other tools using the SSH socket, such as VSCode.
+
+To create an SSH key and store it in your vault, you can run:
+`goldwarden ssh add --name <name>`
+
+You can then list your SSH keys:
+`goldwarden ssh list`
+or 
+`ssh-add -L`
+
+Internally, this is stored as a Bitwarden secure note with the following custom fields:
+```
+custom-type: ssh-key
+private-key: <contents of id_ed25519> (hidden field)
+public-key: <contents of id_ed25519.pub>
+```
+
+## Git Signing
+If you want to sign your git commits using an SSH key from your vault, you need to edit your `~/.gitconfig`:
+```
+[user]
+        email = <your email>
+        name = <your name>
+        signingKey = <your public key>
+[commit]
+        gpgsign = true
+[gpg]
+        format = ssh
+```
+
+When you do a commit, Goldwarden will prompt you to verify (using system authentication or biometrics) and sign your git commit.
+
