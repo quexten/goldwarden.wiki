@@ -14,6 +14,7 @@ Due to an upstream bug, if you are seeing a blurry application, try setting:
 default=kde
 org.freedesktop.impl.portal.Settings=kde;gtk;
 ```
+and reboot.
 
 If that does not work, you can try forcing the use of XWayland, as described out in:
 https://github.com/quexten/goldwarden/issues/35#issuecomment-1872587197
