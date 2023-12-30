@@ -5,3 +5,5 @@ In order to set this up, run:
 `goldwarden setup browserbiometrics`
 
 Then, enable biometrics in your browser extension.
+*This currently only works with browsers that are not running inside of flatpak/snap sandboxes.*
+
