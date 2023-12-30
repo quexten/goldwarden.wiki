@@ -4,7 +4,17 @@ Goldwarden can store SSH keys in your Bitwarden and serve them directly via the 
 
 
 To get started, you need to configure your SSH_AUTH_SOCK environment variable to use Goldwarden's SSH socket:
-`SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock`
+
+#### Daemon in CLI/No Sandbox
+```
+SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock
+```
+
+#### Daemon in Flatpak
+```
+SSH_AUTH_SOCK=~/.var/app/com.quexten.Goldwarden/data/ssh-auth-sock
+```
+
 This should be done in your .bashrc or .zshrc file in order to be available whenever you use your terminal. This also works with other tools using the SSH socket, such as VSCode.
 
 To create an SSH key and store it in your vault, you can run:
