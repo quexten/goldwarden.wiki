@@ -20,5 +20,5 @@ goldwarden config set-notifications-url https://my.bitwarden.domain/notification
 ```
 
 Finally, you can login:
-`goldwarden login --email <email>`
+`goldwarden vault login --email <email>`
 
