@@ -4,7 +4,7 @@ To get started, run:
 in order to make sure that the daemon automatically starts on boot, and that the polkit permission required for system authentication is available.
 
 Next, set a pin for your vault:
-`goldwarden set pin`
+`goldwarden vault pin set`
 
 And, if you have a custom server, configure the endpoints:
 ```
