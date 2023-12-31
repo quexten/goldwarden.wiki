@@ -18,3 +18,6 @@ and reboot.
 
 If that does not work, you can try forcing the use of XWayland, as described out in:
 https://github.com/quexten/goldwarden/issues/35#issuecomment-1872587197
+
+### Fido2 Support
+If you run the daemon in the flatpak, it is sandboxed from accessing fido2 devices. There is no good technical solution to pass in fido2 devices available yet, so in the meantime, launch the flatpak with the `--device=all` permission.
