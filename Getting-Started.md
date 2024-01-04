@@ -22,3 +22,15 @@ goldwarden config set-notifications-url https://my.bitwarden.domain/notification
 Finally, you can login:
 `goldwarden vault login --email <email>`
 
+
+### Unusual Traffic
+If you get an error about unusual traffic, you can try loggin in with an API key instead. This is how you get it:
+https://bitwarden.com/help/personal-api-key/
+
+And then configure it in goldwarden using:
+```
+goldwarden config set-api-client-id <my-client-id>
+```
+```
+goldwarden config set-api-client-secret <my-client-secret>
+```
