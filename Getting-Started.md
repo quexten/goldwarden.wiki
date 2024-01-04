@@ -29,8 +29,8 @@ https://bitwarden.com/help/personal-api-key/
 
 And then configure it in goldwarden using:
 ```
-goldwarden config set-api-client-id <my-client-id>
+goldwarden config set-client-id <my-client-id>
 ```
 ```
-goldwarden config set-api-client-secret <my-client-secret>
+goldwarden config set-client-secret <my-client-secret>
 ```
