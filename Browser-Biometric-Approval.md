@@ -5,7 +5,7 @@ In order to set this up, run:
 `goldwarden setup browserbiometrics`
 
 Then, enable biometrics in your browser extension.
-*This currently only works with browsers that are not running inside of flatpak/snap sandboxes.*
+**This currently only works with browsers that are not running inside of flatpak/snap sandboxes.**
 
 Sometimes, automatic detection of your browser might fail. To fix this, create a "nativemessaginghosts" folder, for mozilla based browsers this is in a directory such as:
 `~/.mozilla/native-messaging-hosts/`, `~/.librewolf/native-messaging-hosts/` and so on.
