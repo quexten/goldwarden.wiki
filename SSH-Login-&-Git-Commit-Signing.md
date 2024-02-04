@@ -5,12 +5,18 @@ Goldwarden can store SSH keys in your Bitwarden and serve them directly via the 
 
 To get started, you need to configure your SSH_AUTH_SOCK environment variable to use Goldwarden's SSH socket:
 
-#### Daemon in CLI/No Sandbox
+#### Daemon in CLI/No Sandbox on Linux/Mac
 ```
 SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock
 ```
 
-#### Daemon in Flatpak
+### Windows
+Disable your openssh Windows service as described here:
+https://developer.1password.com/docs/ssh/get-started/#step-4-configure-your-ssh-or-git-client
+
+Next, restart your goldwarden daemon. That's it.
+
+#### Daemon in Flatpak (Linux)
 ```
 SSH_AUTH_SOCK=~/.var/app/com.quexten.Goldwarden/data/ssh-auth-sock
 ```
