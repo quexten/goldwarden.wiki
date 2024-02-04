@@ -10,7 +10,7 @@ To get started, you need to configure your SSH_AUTH_SOCK environment variable to
 SSH_AUTH_SOCK=~/.goldwarden-ssh-agent.sock
 ```
 
-### Windows
+#### Windows
 Disable your openssh Windows service as described here:
 https://developer.1password.com/docs/ssh/get-started/#step-4-configure-your-ssh-or-git-client
 
