@@ -1,3 +1,16 @@
+# Locking behaviour
+
+The 3 states for a vault are: Logged Out, Locked(No Key), Locked(With Key), and Unlocked.
+When you boot your system, the vault state is locked (no key). On the first time accessing the vault in this state, 
+your pin is required, and it goes to "Unlocked. When your vault gets locked now, it is in locked (with key). In either locked (with key) or unlocked, first your biometrics/user password will be verified. If that does not work, your pin will be asked.
+
+Locking happens when:
+- Your system is idle for 15 minutes
+- Your screen gets locked
+- You manually lock it
+
+# Threat model
+
 [WIP]
 
 The threat model considers passive attackers against disk and memory, and very *simple* active attackers.
