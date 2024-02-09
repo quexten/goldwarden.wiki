@@ -9,6 +9,8 @@ Locking happens when:
 - Your screen gets locked
 - You manually lock it
 
+On the CLI/SSH, the calling application (terminal/vscode/etc.) is remembered and granted access for a while. This is bound to the calling applications, so any other application running under the same user would still have to authenticate.
+
 # Threat model
 
 [WIP]
