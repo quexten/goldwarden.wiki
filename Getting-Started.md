@@ -3,6 +3,7 @@ To get started, run:
 `goldwarden setup polkit`.
 `goldwarden setup systemd`
 in order to make sure that the daemon automatically starts on boot, and that the polkit permission required for system authentication is available.
+**Make sure to do this under the normal user account, not root**
 
 ## Windows
 Setup goldwarden as a task to startup according to https://superuser.com/questions/1168587/how-to-run-an-exe-application-as-a-background-task-on-startup. The command should be `goldwarden.exe daemonize`.
