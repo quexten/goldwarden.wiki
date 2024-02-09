@@ -1,3 +1,4 @@
+# This feature is currently only supported in the Flatpak builds
 
 [goldwarden_autofill.webm](https://github.com/quexten/goldwarden/assets/11866552/6ac7cdc2-0cd7-42fd-9fd0-cfff26e2ceee)
 
