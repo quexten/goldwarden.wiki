@@ -21,3 +21,7 @@ https://github.com/quexten/goldwarden/issues/35#issuecomment-1872587197
 
 ### Fido2 Support
 If you run the daemon in the flatpak, it is sandboxed from accessing fido2 devices. There is no good technical solution to pass in fido2 devices available yet, so in the meantime, launch the flatpak with the `--device=all` permission.
+
+### CLI
+You can use an externally installed cli by configuring the socket path to `GOLDWARDEN_SOCKET_PATH=/home/$USER/.var/app/com.quexten.Goldwarden/data/goldwarden.sock`
+Alternatively, you can use the cli included in the flatpak: `flatpak run --command=goldwarden com.quexten.Goldwarden`. Feel free to alias this in your shell.
