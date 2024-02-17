@@ -3,6 +3,9 @@ This means that you can use Goldwarden to unlock your browser extension using Li
 
 In order to set this up, run:
 `goldwarden setup browserbiometrics`
+or, if you have the flatpak:
+`flatpak run --filesystem=home --command=goldwarden com.quexten.Goldwarden setup browserbiometrics`
+
 
 Then, enable biometrics in your browser extension.
 **This currently only works with browsers that are not running inside of flatpak/snap sandboxes.**
