@@ -1,5 +1,3 @@
-# This feature is currently only supported in the Flatpak builds
-
 [goldwarden_autofill.webm](https://github.com/quexten/goldwarden/assets/11866552/6ac7cdc2-0cd7-42fd-9fd0-cfff26e2ceee)
 
 *To use this feature, either the Flatpak, or the python frontend (ui/main.py) need to be running.*
@@ -17,5 +15,4 @@ gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/or
 gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/gwautofill/ binding '<Ctrl><Alt>a'
 ```
 
-By default, the remote desktop portal is used. As long as your desktop environment handle this (KDE and Gnome do, wlroots does not yet)
-this enables autotyping without having to modify permissions to access uinput.
+By default, the remote desktop portal is used on Wayland. As long as your desktop environment handle this (KDE and Gnome do, wlroots does not yet). On XOrg no portal is required. On Windows/Mac pyautogui is used.
